@@ -1,0 +1,321 @@
+/* ==========================================================================
+   Camada de marca do Celso Kamura Vila Olímpia sobre o template Spa Magic.
+   Cores da logo do Instagram (preto, quase branco, cinza); tipografia Jost
+   como aproximação da logo (ver identidade.md).
+   ========================================================================== */
+
+:root {
+	--preto: #0B0B0B;
+	--texto: #141414;
+	--texto-suave: #55554F;
+	--claro: #F4F4F2;
+	--claro-2: #EAEAE6;
+	--branco: #FFFFFF;
+	--cinza: #A0A0A0;
+	--cinza-escuro: #8A8A8A;
+	--linha: rgba(0, 0, 0, .1);
+}
+
+html { scroll-behavior: smooth; }
+
+body,
+h1, h2, h3, h4, h5, h6,
+p, a, li, span, button, cite {
+	font-family: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body { color: var(--texto); background: var(--claro); }
+
+.txt-color-01 { color: var(--texto) !important; }
+.txt-color-05 { color: var(--texto-suave) !important; }
+.bg-color-01 { background-color: var(--claro) !important; }
+.bg-color-02 { background-color: var(--claro-2) !important; }
+.bg-color-escuro { background-color: var(--preto); color: #ECECEC; }
+.bg-color-escuro h3, .bg-color-escuro h5, .bg-color-escuro p { color: #ECECEC; }
+
+h2, h3, h5 { font-weight: 300; letter-spacing: .01em; }
+.h3-xl { font-size: 2.75rem; line-height: 1.15; }
+.h3-md { font-size: 2.25rem; line-height: 1.2; }
+
+.kicker {
+	display: inline-block;
+	font-size: .78rem;
+	font-weight: 500;
+	letter-spacing: .28em;
+	text-transform: uppercase;
+	color: var(--cinza-escuro);
+	margin-bottom: 14px;
+}
+.bg-color-escuro .kicker, .caption-txt .kicker { color: var(--cinza); }
+
+/* --- Wordmark (logo recriada em tipografia) ------------------------------ */
+.wordmark {
+	display: inline-grid;
+	grid-template-columns: auto auto;
+	align-items: baseline;
+	line-height: 1;
+	text-decoration: none !important;
+	color: var(--texto);
+}
+.wordmark .wm-celso { font-weight: 200; font-size: 1.7rem; letter-spacing: .01em; }
+.wordmark .wm-kamura { font-weight: 600; font-size: 1.7rem; letter-spacing: .01em; margin-left: 1px; }
+.wordmark .wm-unidade {
+	grid-column: 2;
+	justify-self: end;
+	font-size: .52rem;
+	font-weight: 500;
+	letter-spacing: .32em;
+	text-transform: uppercase;
+	margin-top: 3px;
+	margin-right: -.32em;
+}
+.logo-white.wordmark { color: #ECECEC; }
+.desktoplogo .wordmark { padding-top: 22px; }
+.scroll .desktoplogo .wordmark { padding-top: 16px; }
+
+/* --- Cabeçalho ----------------------------------------------------------- */
+.tra-menu.navbar-light .wsmenu > .wsmenu-list > li > a {
+	font-weight: 400;
+	letter-spacing: .06em;
+	color: #ECECEC;
+}
+.tra-menu.navbar-light .scroll .wsmenu > .wsmenu-list > li > a { color: var(--texto); }
+.tra-menu .wsmainfull.scroll { background-color: var(--branco); box-shadow: 0 1px 0 var(--linha); }
+.header-phone a span.bg-color-09 { background-color: var(--branco) !important; color: var(--preto) !important; }
+.scroll .header-phone a span.bg-color-09 { background-color: var(--preto) !important; color: var(--branco) !important; }
+
+.wsmobileheader { background-color: var(--preto); }
+.wsmobileheader .smllogo { padding-top: 14px; }
+.wsmobileheader .wordmark { color: #ECECEC; }
+.wsmobileheader .wordmark .wm-celso,
+.wsmobileheader .wordmark .wm-kamura { font-size: 1.45rem; }
+.wsanimated-arrow span,
+.wsanimated-arrow span:before,
+.wsanimated-arrow span:after { background: #ECECEC; }
+
+/* --- Hero (slide único, estático) ---------------------------------------- */
+#hero-1 .slider,
+#hero-1 .slider .slides { height: 92vh; min-height: 560px; max-height: 780px; }
+#hero-1 .slider .slides li { opacity: 1; }
+#hero-1 .slider .slides li img { object-fit: cover; object-position: 40% 50%; }
+#hero-1 .slider .slides li::after {
+	content: "";
+	position: absolute; inset: 0;
+	background: linear-gradient(90deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.62) 45%, rgba(0,0,0,.25) 100%);
+	z-index: 1;
+}
+#hero-1 .slider .slides li .caption { opacity: 1; z-index: 2; }
+#hero-1 .caption-txt { margin-top: 40px; }
+#hero-1 h2 { font-size: 4.2rem; font-weight: 300; line-height: 1.08; letter-spacing: 0; margin-bottom: 20px; }
+#hero-1 .caption-txt p { font-size: 1.15rem; line-height: 1.6; color: #E4E4E0; max-width: 520px; margin-bottom: 30px; }
+#hero-1 .hero-nota { font-size: .95rem; margin-top: 22px; margin-bottom: 0; color: #D6D6D0; }
+#hero-1 .hero-nota i { color: var(--cinza); margin-right: 4px; }
+#hero-1 .hero-nota span { color: var(--cinza); font-size: .85rem; }
+
+/* --- Botões -------------------------------------------------------------- */
+.btn-marca-claro, .btn-marca-contorno {
+	border-radius: 0;
+	font-weight: 500;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+	font-size: .85rem;
+	padding: 15px 26px;
+	transition: all .25s ease;
+}
+.btn-marca-claro { background: var(--branco); color: var(--preto) !important; border: 1px solid var(--branco); }
+.btn-marca-claro:hover { background: transparent; color: var(--branco) !important; }
+.btn-marca-contorno { background: transparent; color: var(--branco) !important; border: 1px solid rgba(255,255,255,.55); }
+.btn-marca-contorno:hover { background: var(--branco); color: var(--preto) !important; }
+.btn-marca-claro i, .btn-marca-contorno i { margin-right: 6px; }
+
+.chip {
+	display: inline-block;
+	font-size: .72rem;
+	font-weight: 500;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+	padding: 3px 9px;
+	border: 1px dashed var(--cinza);
+	color: var(--cinza);
+	vertical-align: middle;
+	margin-left: 6px;
+}
+
+/* --- Sobre --------------------------------------------------------------- */
+.foto-arredondada { border-radius: 2px; }
+#sobre .txt-list .list-item i { color: var(--cinza-escuro); }
+#sobre .txt-list p strong { color: var(--texto); font-weight: 500; }
+
+/* --- Serviços ------------------------------------------------------------ */
+.servicos-grid { margin-bottom: 10px; }
+.servico {
+	border-top: 1px solid rgba(255,255,255,.18);
+	padding: 26px 4px 34px;
+	height: 100%;
+}
+.servico-num { display: block; font-size: .8rem; letter-spacing: .3em; color: var(--cinza); margin-bottom: 14px; }
+.servico h5 { font-size: 1.45rem; font-weight: 400; margin-bottom: 10px; }
+.servico p { font-size: 1rem; line-height: 1.6; color: #B9B9B4 !important; margin: 0; }
+.servicos-noivas { margin-top: 26px; color: #B9B9B4 !important; font-size: 1rem; }
+
+/* --- Resultados ---------------------------------------------------------- */
+.foto-card { position: relative; margin: 0 0 24px; overflow: hidden; background: var(--claro-2); }
+.foto-card img { width: 100%; height: 248px; object-fit: cover; display: block; }
+.foto-card.alta img { height: 520px; object-position: 50% 30%; }
+.foto-card figcaption {
+	position: absolute; left: 0; bottom: 0;
+	background: rgba(11,11,11,.78);
+	color: #ECECEC;
+	font-size: .82rem;
+	letter-spacing: .06em;
+	padding: 7px 12px;
+}
+
+/* --- Espaço -------------------------------------------------------------- */
+.espaco-grid {
+	display: grid;
+	grid-template-columns: 2fr 1fr;
+	grid-auto-rows: 260px;
+	gap: 14px;
+}
+.espaco-grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.espaco-grid .g-larga { grid-row: span 1; }
+.espaco-grid .g-alta { grid-row: span 2; grid-column: 2; grid-row-start: 1; }
+
+/* --- Avaliações ---------------------------------------------------------- */
+.avaliacao {
+	background: var(--branco);
+	border: 1px solid var(--linha);
+	padding: 28px 26px 22px;
+	margin: 0 0 28px;
+	height: calc(100% - 28px);
+	display: flex; flex-direction: column;
+}
+.avaliacao .estrelas { color: var(--texto); font-size: .8rem; letter-spacing: 2px; margin-bottom: 14px; }
+.avaliacao p { font-size: 1.05rem; line-height: 1.65; color: var(--texto); flex: 1; }
+.avaliacao cite { font-style: normal; font-size: .85rem; color: var(--texto-suave); letter-spacing: .03em; }
+
+/* --- Visite -------------------------------------------------------------- */
+.visite-txt p { color: #B9B9B4 !important; font-size: 1.1rem; }
+.visite-lista { list-style: none; padding: 0; margin: 24px 0 30px; }
+.visite-lista li { color: #ECECEC; font-size: 1.02rem; padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,.1); }
+.visite-lista li i { width: 26px; color: var(--cinza); }
+.visite-botoes .btn { margin: 0 10px 12px 0; }
+
+/* --- Rodapé -------------------------------------------------------------- */
+#footer-1 { background: #000; padding: 50px 0 30px; }
+.wordmark-rodape { color: #ECECEC; margin-bottom: 14px; }
+.rodape-txt { color: #8F8F8A; font-size: .9rem; margin-bottom: 6px; }
+.rodape-links a { color: #ECECEC; margin-left: 18px; font-size: .95rem; }
+.rodape-links a:first-child { margin-left: 0; }
+.demo-bar {
+	background: #000;
+	color: #8F8F8A;
+	font-size: .78rem;
+	text-align: center;
+	padding: 10px 70px 14px 16px;
+	border-top: 1px solid #1d1d1d;
+}
+
+/* --- WhatsApp flutuante -------------------------------------------------- */
+.whats-flutuante {
+	position: fixed; right: 18px; bottom: 18px; z-index: 999;
+	width: 56px; height: 56px; border-radius: 50%;
+	background: var(--preto); color: var(--branco) !important;
+	border: 1px solid rgba(255,255,255,.35);
+	display: flex; align-items: center; justify-content: center;
+	font-size: 1.7rem; box-shadow: 0 6px 18px rgba(0,0,0,.25);
+}
+
+/* --- Celular ------------------------------------------------------------- */
+@media (max-width: 991.98px) {
+	.wsmenu > .wsmenu-list { background: var(--preto); }
+	.wsmenu > .wsmenu-list > li > a { color: #ECECEC !important; border-bottom-color: rgba(255,255,255,.08) !important; }
+	#hero-1 h2 { font-size: 3.2rem; }
+}
+
+@media (max-width: 767.98px) {
+	#hero-1 .slider, #hero-1 .slider .slides { height: 88vh; min-height: 600px; max-height: none; }
+	#hero-1 .slider .slides li::after { background: linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.78) 55%, rgba(0,0,0,.88) 100%); }
+	#hero-1 .slider .slides li img { object-position: 30% 50%; }
+	#hero-1 .caption-txt { margin-top: 70px; padding: 0 6px; }
+	#hero-1 h2 { font-size: 2.6rem; }
+	#hero-1 .caption-txt p { font-size: 1.05rem; }
+	.h3-xl { font-size: 2.1rem; }
+	.h3-md { font-size: 1.9rem; }
+	.foto-card.alta img { height: 420px; }
+	.foto-card img { height: 220px; }
+	.espaco-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 180px; gap: 10px; }
+	.espaco-grid .g-larga { grid-column: 1 / span 2; }
+	.espaco-grid .g-alta { grid-column: 2; grid-row: 2 / span 2; }
+	.rodape-links a { margin: 0 18px 0 0; }
+	.visite-botoes .btn { display: block; width: 100%; margin: 0 0 12px; }
+}
+
+/* Rolagem na janela (o template rolava dentro do body no mobile) */
+@media only screen and (max-width: 991px) {
+  html { overflow: visible; height: auto; }
+  body { height: auto; overflow-y: visible; overflow-x: hidden; }
+  body.wsactive { overflow: hidden; }
+}
+
+/* Cabeçalho do celular em preto da marca: o nome claro fica legível */
+.wsmobileheader { background-color: var(--preto) !important; box-shadow: none; }
+.wsanimated-arrow span,
+.wsanimated-arrow span:before,
+.wsanimated-arrow span:after { background-color: #ECECEC !important; }
+.wsactive .wsanimated-arrow span { background-color: transparent !important; }
+
+/* Ícone do WhatsApp no botão Agendar do menu */
+.header-phone a span { background-color: #ECECEC !important; color: #0B0B0B !important; }
+.header-phone a span i { color: #0B0B0B !important; }
+.scroll .header-phone a span { background-color: #0B0B0B !important; color: #ECECEC !important; }
+.scroll .header-phone a span i { color: #ECECEC !important; }
+
+/* O template troca a logo com display:block; o nome recriado precisa de grid */
+.tra-menu.navbar-light .scroll .logo-black.wordmark { display: inline-grid; }
+
+/* --- Noivas ---------------------------------------------------------------- */
+#noivas .section-title .chip { margin-top: 14px; }
+.chip-escuro { border-color: var(--cinza-escuro); color: var(--texto-suave); }
+.pacote {
+	background: var(--branco);
+	border: 1px solid var(--linha);
+	padding: 30px 28px 26px;
+	margin: 0 0 28px;
+	height: calc(100% - 28px);
+}
+.pacote-destaque { background: var(--preto); border-color: var(--preto); }
+.pacote-tag {
+	display: block;
+	font-size: .72rem;
+	font-weight: 500;
+	letter-spacing: .3em;
+	text-transform: uppercase;
+	color: var(--cinza-escuro);
+	margin-bottom: 6px;
+}
+.pacote h4 { font-size: 1.9rem; font-weight: 300; letter-spacing: .01em; margin-bottom: 18px; color: var(--texto); }
+.pacote ul { list-style: none; padding: 0; margin: 0; }
+.pacote li {
+	position: relative;
+	padding: 7px 0 7px 18px;
+	border-top: 1px solid var(--linha);
+	font-size: 1rem;
+	line-height: 1.5;
+	color: var(--texto-suave);
+}
+.pacote li::before { content: ""; position: absolute; left: 0; top: 16px; width: 6px; height: 6px; border: 1px solid var(--cinza-escuro); border-radius: 50%; }
+.pacote-destaque h4 { color: #ECECEC; }
+.pacote-destaque .pacote-tag { color: var(--cinza); }
+.pacote-destaque li { color: #C9C9C4; border-top-color: rgba(255,255,255,.14); }
+.pacote-destaque li::before { border-color: var(--cinza); }
+.madrinhas-titulo { font-size: 1.7rem; font-weight: 300; color: var(--texto); }
+.btn-marca-escuro { background: var(--preto); color: #ECECEC !important; border: 1px solid var(--preto); margin-top: 10px; }
+.btn-marca-escuro:hover { background: transparent; color: var(--preto) !important; }
+.btn-marca-escuro i { margin-right: 6px; }
+.servicos-noivas a { color: #ECECEC; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 767px) {
+	.pacote h4 { font-size: 1.6rem; }
+	.madrinhas-titulo { font-size: 1.4rem; }
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celso Kamura Vila Olímpia · São Paulo</title>
+<meta name="description" content="Celso Kamura Vila Olímpia — salão em São Paulo. Agende pelo WhatsApp, veja avaliações e como chegar.">
+<meta name="theme-color" content="#282828">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: elegante, silencioso, premium de bairro nobre — poucas cores, muito ar
+   IDEA: o cartão de visita de um salão de alta costura capilar
+   PICTURE: mechas de cabelo desenhadas em SVG, fluindo atrás da marca
+   COLOUR and TYPE: carvão #282828 (cor da marca) + marfim + um toque de rosé; Bodoni Moda na marca, Jost no texto
+   LAYOUT: coluna única de celular (máx. 460px), botão principal grande, lista de links, rodapé com horários */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f6f3ef,#1c1c1c);--card:light-dark(#ffffff,#262626);
+  --ink:light-dark(#1f1f1f,#f3efe9);--muted:light-dark(#6b6661,#a9a39b);
+  --line:light-dark(#e4ded6,#363433);--hero:#282828;--rose:#e2b3b0;--ok:#4fb57d;--off:#c7756f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+.wrap{max-width:460px;margin:0 auto;padding:0 0 40px}
+.hero{position:relative;background:var(--hero);color:#f3efe9;padding:56px 24px 30px;text-align:center;overflow:hidden;border-radius:0 0 28px 28px}
+.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero>*:not(svg){position:relative}
+.brand{font:600 44px/1.05 "Bodoni Moda",Didot,serif;letter-spacing:.02em;margin:0}
+.loc{margin:8px 0 0;color:#cfc8bf;font-size:15px}
+.bio{margin:14px auto 0;max-width:30ch;font-size:16px;color:#e9e3db}
+.status{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:14px;white-space:nowrap}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--off)}.status.open .dot{background:var(--ok);box-shadow:0 0 0 4px rgba(79,181,125,.22)}
+main{padding:22px 18px 0;display:grid;gap:12px}
+.cta{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:16px;background:var(--rose);color:#232020;font-weight:600;font-size:17px;text-decoration:none;box-shadow:0 8px 22px -12px rgba(120,60,60,.6);transition:transform .15s}
+.cta:active{transform:scale(.98)}
+.cta.wa{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:2px 0 6px}
+.chips p{width:100%;margin:0 0 2px;text-align:center;font-size:14px;color:var(--muted)}
+.chip{min-height:40px;padding:8px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px Jost,sans-serif;text-decoration:none;display:inline-flex;align-items:center}
+.link{display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;transition:border-color .15s}
+.link:hover,.chip:hover{border-color:var(--muted)}
+.link:focus-visible,.cta:focus-visible,.chip:focus-visible,button:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.ic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:light-dark(#f1ece6,#2f2e2d)}
+.ic svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.lt{flex:1}.lt b{display:block;font-weight:500;font-size:16px}.lt small{color:var(--muted);font-size:13px}
+.arr{color:var(--muted)}
+section.info{margin:26px 18px 0;padding:20px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+h2{font:600 20px/1.2 "Bodoni Moda",serif;margin:0 0 12px}
+.hours{width:100%;border-collapse:collapse;font-size:15px}
+.hours td{padding:6px 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;white-space:nowrap}
+.hours tr.today td{font-weight:600}.hours tr:last-child td{border:0}
+.addr{margin:14px 0 0;font-size:15px;color:var(--muted)}
+.row{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.btn{flex:1 1 140px;min-height:46px;border-radius:12px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Jost,sans-serif;cursor:pointer;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px}
+footer{text-align:center;margin-top:26px;font-size:13px;color:var(--muted)}
+footer a{color:inherit}
+.note{margin:14px 18px 0;font-size:13px;color:var(--muted);text-align:center}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;background:#282828;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.hero path{animation:none!important}.cta,.toast{transition:none}}
+@keyframes drift{to{stroke-dashoffset:-400}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="strands"></svg>
+    <h1 class="brand">C.KAMURA</h1>
+    <p class="loc" id="loc"></p>
+    <p class="bio" id="bio"></p>
+    <div class="status" id="status"><span class="dot"></span><span id="statusTxt">Verificando horário…</span></div>
+  </header>
+
+  <main>
+    <a class="cta" id="ctaAgenda" href="#" data-track="agendar_online" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+      Agendar online
+    </a>
+    <a class="cta wa" id="ctaMain" href="#" data-track="whatsapp_principal" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3Z"/></svg>
+      Falar no WhatsApp
+    </a>
+    <div class="chips" id="chips"><p>Ou chame no WhatsApp já com o serviço:</p></div>
+    <div id="links" style="display:grid;gap:12px"></div>
+  </main>
+
+  <section class="info" aria-labelledby="h-hours">
+    <h2 id="h-hours">Horário de atendimento</h2>
+    <table class="hours" id="hours"></table>
+    <p class="addr" id="addr"></p>
+    <div class="row">
+      <button class="btn" id="vcard" data-track="salvar_contato">Salvar contato</button>
+      <a class="btn" id="review" href="#" data-track="avaliar_google" rel="noopener">Avaliar no Google</a>
+    </div>
+  </section>
+
+    <footer>© <span id="yr"></span> Celso Kamura Vila Olímpia · <a href="https://newprofitmarketing.com.br" rel="noopener">por NPM</a></footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+/* ======== CONFIGURAÇÃO — único bloco a editar ======== */
+const CFG = {
+  nome: "Celso Kamura Vila Olímpia",
+  local: "Vila Olímpia · São Paulo",
+  bio: "Corte, cor e tratamento com a assinatura Kamura.",
+  whatsapp: "5511943449899",
+  msg: "Olá! Vim pelo Instagram e gostaria de agendar um horário.",
+  endereco: "Av. Dr. Cardoso de Melo, 302 — Vila Olímpia, São Paulo/SP",
+  placeId: "",                // Place ID do Google: deixa o "Avaliar" abrir direto a caixa de estrelas
+  linkAvaliar: "",            // link "Pedir avaliações" do painel do Google (g.page/r/.../review) — tem prioridade
+  cid: "8036344493517435676",   // ID do perfil no Google Maps
+  instagram: "celsokamura_vilaolimpia",
+  agenda: "",                 // link de agendamento online; vazio = WhatsApp vira o botão principal
+  site: "",                   // site da unidade; vazio = botão escondido (o atual está fora do ar)
+  loja: "https://www.ckamura.com.br",
+  // 0=dom … 6=sáb · [abre, fecha] · null = fechado
+  horarios: [null,null,[9,20],[9,20],[9,20],[9,20],[9,20]],
+  servicos: ["Corte","Coloração","Reflexo","Hidratação","Alisamento","Escova"],
+  utm: "utm_source=instagram&utm_medium=bio&utm_campaign=biosite"
+};
+const DIAS = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
+/* ===================================================== */
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const wa = txt => "https://wa.me/" + CFG.whatsapp + "?text=" + encodeURIComponent(txt);
+const q = encodeURIComponent("C.Kamura " + CFG.endereco);
+const perfil = CFG.cid ? "https://www.google.com/maps?cid=" + CFG.cid : "https://www.google.com/maps/search/?api=1&query=" + q;
+const withUtm = u => u + (u.includes("?") ? "&" : "?") + CFG.utm;
+
+/* rastreamento: dispara no Pixel da Meta e no dataLayer se existirem */
+const track = name => {
+  try { window.fbq && fbq("trackCustom", "BioClick", { botao: name }); } catch(e){}
+  try { (window.dataLayer = window.dataLayer || []).push({ event: "bio_click", botao: name }); } catch(e){}
+};
+
+$("loc").textContent = CFG.local;
+$("bio").textContent = CFG.bio;
+$("addr").textContent = CFG.endereco;
+$("yr").textContent = new Date().getFullYear();
+$("ctaMain").href = wa(CFG.msg);
+if (CFG.agenda) $("ctaAgenda").href = withUtm(CFG.agenda);
+else { $("ctaAgenda").remove(); $("ctaMain").classList.remove("wa"); $("ctaMain").lastChild.textContent = " Agendar pelo WhatsApp "; }
+
+$("chips").insertAdjacentHTML("beforeend", CFG.servicos.map(s =>
+  `<a class="chip" href="${esc(wa("Olá! Vim pelo Instagram e quero agendar: " + s + "."))}" data-track="servico_${esc(s.toLowerCase().replace(/\s+/g,'_'))}" rel="noopener">${esc(s)}</a>`).join(""));
+
+const I = {
+  star:'<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9Z"/>',
+  pin:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',
+  ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/>',
+  bag:'<path d="M5 8h14l-1 12H6Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'
+};
+const LINKS = [
+  { t:"Ver avaliações no Google", s:"O que as clientes dizem", i:"star", h:perfil, k:"ver_avaliacoes" },
+  { t:"Como chegar", s:"Rota no Google Maps", i:"pin", h:"https://www.google.com/maps/dir/?api=1&destination=" + q, k:"como_chegar" },
+  CFG.site && { t:"Site", s:"Conheça a unidade", i:"globe", h:withUtm(CFG.site), k:"site" },
+  { t:"Produtos C.Kamura", s:"Leve o cuidado do salão para casa", i:"bag", h:withUtm(CFG.loja), k:"loja" },
+  CFG.instagram && { t:"Instagram", s:"@" + CFG.instagram, i:"ig", h:"https://instagram.com/" + CFG.instagram, k:"instagram" }
+].filter(Boolean);
+$("links").innerHTML = LINKS.map(l =>
+  `<a class="link" href="${esc(l.h)}" data-track="${l.k}" rel="noopener">
+     <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true">${I[l.i]}</svg></span>
+     <span class="lt"><b>${esc(l.t)}</b><small>${esc(l.s)}</small></span><span class="arr" aria-hidden="true">›</span></a>`).join("");
+
+$("review").href = CFG.linkAvaliar ? CFG.linkAvaliar
+  : CFG.placeId ? "https://search.google.com/local/writereview?placeid=" + encodeURIComponent(CFG.placeId)
+  : perfil;
+
+/* horário + status em tempo real (fuso de São Paulo) */
+const fmt = h => { const m = Math.round((h % 1) * 60); return Math.floor(h) + "h" + (m ? String(m).padStart(2,"0") : ""); };
+const parts = new Intl.DateTimeFormat("en-US",{timeZone:"America/Sao_Paulo",weekday:"short",hour:"numeric",minute:"numeric",hour12:false}).formatToParts(new Date());
+const wd = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(parts.find(p=>p.type==="weekday").value);
+const now = (+parts.find(p=>p.type==="hour").value % 24) + (+parts.find(p=>p.type==="minute").value) / 60;
+$("hours").innerHTML = [1,2,3,4,5,6,0].map(d => {
+  const h = CFG.horarios[d];
+  return `<tr class="${d===wd?'today':''}"><td>${DIAS[d]}</td><td>${h ? fmt(h[0]) + " – " + fmt(h[1]) : "Fechado"}</td></tr>`;
+}).join("");
+const today = CFG.horarios[wd];
+let txt;
+if (today && now >= today[0] && now < today[1]) { $("status").classList.add("open"); txt = "Aberto agora · fecha às " + fmt(today[1]); }
+else if (today && now < today[0]) txt = "Fechado · abre hoje às " + fmt(today[0]);
+else { let d = 1; while (d < 8 && !CFG.horarios[(wd + d) % 7]) d++;
+  const n = (wd + d) % 7; txt = "Fechado · abre " + (d === 1 ? "amanhã" : DIAS[n].toLowerCase()) + " às " + fmt(CFG.horarios[n][0]); }
+$("statusTxt").textContent = txt;
+
+/* salvar contato (vCard) */
+const toast = m => { const t = $("toast"); t.textContent = m; t.classList.add("on"); setTimeout(() => t.classList.remove("on"), 2600); };
+$("vcard").addEventListener("click", () => {
+  const v = ["BEGIN:VCARD","VERSION:3.0","FN:" + CFG.nome,"ORG:" + CFG.nome,(CFG.agenda ? "URL:" + CFG.agenda : "URL:" + location.href),"TEL;TYPE=CELL:+" + CFG.whatsapp,
+    "ADR;TYPE=WORK:;;" + CFG.endereco.replace(/,/g,"\\,") + ";;;;","END:VCARD"].join("\n");
+  try {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([v], { type: "text/vcard" }));
+    a.download = "celso-kamura-vila-olimpia.vcf"; document.body.appendChild(a); a.click(); a.remove();
+    toast("Contato pronto para salvar");
+  } catch(e) { toast("Abra no celular para salvar o contato"); }
+});
+
+document.addEventListener("click", e => { const a = e.target.closest("[data-track]"); if (a) track(a.dataset.track); });
+
+/* mechas desenhadas */
+const svg = $("strands");
+svg.innerHTML = Array.from({length: 9}, (_, i) => {
+  const y = 30 + i * 30, a = 26 + (i % 3) * 10;
+  return `<path d="M-20 ${y} C 80 ${y - a}, 140 ${y + a}, 220 ${y} S 360 ${y - a}, 430 ${y + 8}" stroke="${i % 3 === 1 ? '#e2b3b0' : '#8a847d'}" stroke-width="${i % 3 === 1 ? 1.3 : .8}" fill="none" stroke-dasharray="320 80" style="animation:drift ${18 + i * 2}s linear infinite"/>`;
+}).join("");
+}
+</script>
+</body>
+</html>

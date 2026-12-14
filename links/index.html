@@ -26,8 +26,9 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Jost,system-u
 .hero{position:relative;background:var(--hero);color:#f3efe9;padding:56px 24px 30px;text-align:center;overflow:hidden;border-radius:0 0 28px 28px}
 .hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
 .hero>*:not(svg){position:relative}
-.brand{font:600 44px/1.05 "Bodoni Moda",Didot,serif;letter-spacing:.02em;margin:0}
-.loc{margin:8px 0 0;color:#cfc8bf;font-size:15px}
+.brand{margin:0;line-height:0}
+.brand img{width:290px;max-width:100%;height:auto}
+.loc{margin:16px 0 0;color:#cfc8bf;font-size:15px}
 .bio{margin:14px auto 0;max-width:30ch;font-size:16px;color:#e9e3db}
 .status{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:14px;white-space:nowrap}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--off)}.status.open .dot{background:var(--ok);box-shadow:0 0 0 4px rgba(79,181,125,.22)}
@@ -66,7 +67,7 @@ footer a{color:inherit}
 <div class="wrap">
   <header class="hero">
     <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true" id="strands"></svg>
-    <h1 class="brand">C.KAMURA</h1>
+    <h1 class="brand"><img src="/img/ckamura-vila-olimpia-branco.svg" alt="Celso Kamura Vila Olímpia" width="290" height="51"></h1>
     <p class="loc" id="loc"></p>
     <p class="bio" id="bio"></p>
     <div class="status" id="status"><span class="dot"></span><span id="statusTxt">Verificando horário…</span></div>
@@ -159,7 +160,6 @@ const LINKS = [
   { t:"Ver avaliações no Google", s:"O que as clientes dizem", i:"star", h:perfil, k:"ver_avaliacoes" },
   { t:"Como chegar", s:"Rota no Google Maps", i:"pin", h:"https://www.google.com/maps/dir/?api=1&destination=" + q, k:"como_chegar" },
   CFG.site && { t:"Site", s:"Conheça a unidade", i:"globe", h:withUtm(CFG.site), k:"site" },
-  { t:"Produtos C.Kamura", s:"Leve o cuidado do salão para casa", i:"bag", h:withUtm(CFG.loja), k:"loja" },
   CFG.instagram && { t:"Instagram", s:"@" + CFG.instagram, i:"ig", h:"https://instagram.com/" + CFG.instagram, k:"instagram" }
 ].filter(Boolean);
 $("links").innerHTML = LINKS.map(l =>

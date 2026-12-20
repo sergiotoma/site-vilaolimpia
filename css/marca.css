@@ -149,6 +149,15 @@ h2, h3, h5 { font-weight: 300; letter-spacing: .01em; }
 	padding: 7px 12px;
 }
 
+/* Resultados: 3 cards verticais 3:4 lado a lado; no celular, carrossel lateral */
+.resultados-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+.resultados-grid .foto-card { margin: 0; aspect-ratio: 3 / 4; }
+.resultados-grid .foto-card img,
+.resultados-grid .foto-card.alta img { width: 100%; height: 100%; object-fit: cover; }
+.foto-loiro img { object-position: 50% 25%; }
+.foto-bege img { object-position: 55% 50%; }
+.foto-unhas img { object-position: 75% 50%; }
+
 /* --- Espaço -------------------------------------------------------------- */
 .espaco-grid {
 	display: grid;
@@ -223,6 +232,13 @@ h2, h3, h5 { font-weight: 300; letter-spacing: .01em; }
 	.h3-xl { font-size: 2.1rem; }
 	.h3-md { font-size: 1.9rem; }
 	.foto-card.alta img { height: 420px; }
+	.resultados-grid {
+		grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78%;
+		gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain;
+		margin: 0 -15px; padding: 0 15px 6px; scroll-padding: 0 15px; scrollbar-width: none;
+	}
+	.resultados-grid::-webkit-scrollbar { display: none; }
+	.resultados-grid .foto-card { scroll-snap-align: start; }
 	.foto-card img { height: 220px; }
 	.espaco-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 180px; gap: 10px; }
 	.espaco-grid .g-larga { grid-column: 1 / span 2; }
